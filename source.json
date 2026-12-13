@@ -1,0 +1,27 @@
+{
+  "name": "Launcher",
+  "identifier": "app.pingponglauncher.source",
+  "subtitle": "Ping pong launcher remote",
+  "iconURL": "https://raw.githubusercontent.com/unrealspinx/PingPongLauncher-Source/main/icon.png",
+  "tintColor": "E5383B",
+  "website": "https://github.com/unrealspinx/PingPongLauncher-Source",
+  "apps": [
+    {
+      "name": "Launcher",
+      "bundleIdentifier": "app.pingponglauncher.remote",
+      "developerName": "unrealspinx",
+      "subtitle": "Arm and fire the ping pong launcher over Bluetooth",
+      "localizedDescription": "Bluetooth remote for the spring-powered ping pong launcher (Arduino UNO R4 WiFi). Arm, fire, pick 1 m / 2 m / 3 m / 4 m+ presets and tune the launcher.",
+      "iconURL": "https://raw.githubusercontent.com/unrealspinx/PingPongLauncher-Source/main/icon.png",
+      "tintColor": "E5383B",
+      "category": "utilities",
+      "version": "",
+      "versionDate": "",
+      "downloadURL": "",
+      "size": 0,
+      "versions": [],
+      "screenshotURLs": []
+    }
+  ],
+  "news": []
+}
