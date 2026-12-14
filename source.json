@@ -15,11 +15,20 @@
       "iconURL": "https://raw.githubusercontent.com/unrealspinx/PingPongLauncher-Source/main/icon.png",
       "tintColor": "E5383B",
       "category": "utilities",
-      "version": "1.0.6",
-      "versionDate": "2026-12-13",
-      "downloadURL": "https://github.com/unrealspinx/PingPongLauncher-Source/releases/download/v1.0.6/Launcher.ipa",
-      "size": 669618,
+      "version": "1.0.7",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://github.com/unrealspinx/PingPongLauncher-Source/releases/download/v1.0.7/Launcher.ipa",
+      "size": 659254,
       "versions": [
+        {
+          "version": "1.0.7",
+          "buildVersion": "7",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/unrealspinx/PingPongLauncher-Source/releases/download/v1.0.7/Launcher.ipa",
+          "size": 659254,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Launcher 1.0.7 (build 7)"
+        },
         {
           "version": "1.0.6",
           "buildVersion": "6",
